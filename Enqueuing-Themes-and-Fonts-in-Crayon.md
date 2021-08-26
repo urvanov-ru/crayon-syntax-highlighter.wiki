@@ -1,0 +1,5 @@
+[Original page](http://aramk.com/blog/2012/01/07/enqueuing-themes-and-fonts-in-crayon/)
+
+I’ve recently been notified of an issue here once again to do with enqueuing CSS. So I decided to take another look and I believe I’ve improved the Crayon capturing and enqueuing process by cleaning it up a bit. Now you’ll see two new options in settings under Themes and Fonts. 
+![two checkboxies for correct enqueuing themes and fonts](https://urvanov.ru/wp-content/uploads/2021/08/enqueuing-themes-and-fonts-in-crayon.png)
+To efficiently enqueue the CSS for themes and fonts in the html header tag the proper way (default) leave these checkboxes ticked. If you’re having issues for some reason with enqueuing not working, you can go for the legacy method and uncheck these boxes. The CSS will then be printed out before each Crayon. Note this will happen each time they are needed, not only once at the top like enqueueing. This is to ensure that the themes and fonts load wherever they appear. It’s better to leave enqueuing on if all works well. 
