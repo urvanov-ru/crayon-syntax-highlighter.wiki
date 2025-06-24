@@ -1,3 +1,7 @@
+WordPress.org has limit 5000 words in changelog. I have truncated changelog in readme.md.
+
+Archived changelog entries:
+
 
 = 2.8.40 =
 * FIXED
